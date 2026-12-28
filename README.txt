@@ -1,0 +1,1 @@
+this lab demonstrates the usage of git and GitHub in the course
