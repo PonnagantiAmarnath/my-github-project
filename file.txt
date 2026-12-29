@@ -1,2 +1,4 @@
 this is the file to store the content
 this is the file1 to store
+solving the merge conflict
+
